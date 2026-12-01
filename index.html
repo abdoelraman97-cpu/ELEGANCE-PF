@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÉLÉGANCE PARFUM | Premium Fragrances</title>
+  <meta name="description" content="ÉLÉGANCE PARFUM: timeless premium perfumes that express personality, confidence and elegance. Explore Midnight Rose, Golden Oud, Royal Amber and more.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ÉLÉGANCE PARFUM">
+  <meta property="og:description" content="Scent that defines your elegance.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1200&q=75">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23C6A15B' font-family='serif'%3E%C3%89%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div class="loader" id="loader" role="status" aria-label="Loading">
+    <p class="loader__logo">ÉLÉGANCE</p>
+    <span class="loader__line"></span>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <a class="skip" href="#collection">Skip to collection</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">ÉLÉGANCE</a>
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#bestseller">Best Seller</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="cart-btn" id="cartOpen" type="button" aria-label="Open cart" aria-controls="cart" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__bg" id="heroBg">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1920&q=75" srcset="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1280&q=75 1280w, https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1920&q=75 1920w" sizes="100vw" alt="" fetchpriority="high">
+      </div>
+      <div class="hero__inner container">
+        <div class="hero__text">
+          <p class="eyebrow hero-anim">Maison de Parfum</p>
+          <h1 class="hero-anim">SCENT THAT DEFINES YOUR <em>ELEGANCE</em></h1>
+          <p class="hero__sub hero-anim">Discover the fragrance that tells your story.</p>
+          <a href="#collection" class="btn btn--gold hero-anim">Explore Collection</a>
+        </div>
+        <figure class="hero__figure hero-anim">
+          <div class="float">
+            <img src="https://images.unsplash.com/photo-1760920250029-36af9369a0bb?auto=format&fit=crop&w=700&q=75" alt="Clear glass perfume bottle with a black cap" width="700" height="933">
+          </div>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#collection" aria-label="Scroll to collection"><span></span></a>
+    </section>
+
+    <section class="section collection" id="collection" aria-labelledby="collectionTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">The Collection</p>
+          <h2 id="collectionTitle">Signature Fragrances</h2>
+          <p>Six compositions, each crafted for a different chapter of you. Eau de Parfum, 50 ml.</p>
+        </header>
+        <div class="filters reveal" role="group" aria-label="Filter by scent family">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="Floral" aria-pressed="false">Floral</button>
+          <button type="button" class="filter" data-filter="Woody" aria-pressed="false">Woody</button>
+          <button type="button" class="filter" data-filter="Oriental" aria-pressed="false">Oriental</button>
+          <button type="button" class="filter" data-filter="Fresh" aria-pressed="false">Fresh</button>
+        </div>
+        <div class="grid">
+        <article class="card reveal" data-family="Floral" style="--delay:0.00s">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=700&q=75" srcset="https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 370px" alt="Midnight Rose perfume bottle" width="700" height="875" loading="lazy" decoding="async">
+            <span class="card__tag">Floral</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Midnight Rose</h3>
+            <p class="card__desc">Damask rose, blackcurrant and dark patchouli. Mysterious and romantic.</p>
+            <div class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★<span></span></div>
+            <div class="card__foot">
+              <p class="price">Rp 1.250.000</p>
+              <button class="btn btn--dark add-to-cart" type="button" data-id="midnight-rose" data-name="Midnight Rose" data-price="1250000" data-image="https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-family="Woody" style="--delay:0.12s">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=75" srcset="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 370px" alt="Golden Oud perfume bottle" width="700" height="875" loading="lazy" decoding="async">
+            <span class="card__tag">Woody</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Golden Oud</h3>
+            <p class="card__desc">Smoked oud, saffron and warm leather. Deep, opulent and long-lasting.</p>
+            <div class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★<span></span></div>
+            <div class="card__foot">
+              <p class="price">Rp 1.850.000</p>
+              <button class="btn btn--dark add-to-cart" type="button" data-id="golden-oud" data-name="Golden Oud" data-price="1850000" data-image="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-family="Floral" style="--delay:0.24s">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1615108395437-df128ad79e80?auto=format&fit=crop&w=700&q=75" srcset="https://images.unsplash.com/photo-1615108395437-df128ad79e80?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1615108395437-df128ad79e80?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1615108395437-df128ad79e80?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 370px" alt="Velvet Bloom perfume bottle" width="700" height="875" loading="lazy" decoding="async">
+            <span class="card__tag">Floral</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Velvet Bloom</h3>
+            <p class="card__desc">Peony, jasmine and soft musk. A gentle, powdery floral embrace.</p>
+            <div class="stars" role="img" aria-label="Rated 4 out of 5">★★★★<span>★</span></div>
+            <div class="card__foot">
+              <p class="price">Rp 1.150.000</p>
+              <button class="btn btn--dark add-to-cart" type="button" data-id="velvet-bloom" data-name="Velvet Bloom" data-price="1150000" data-image="https://images.unsplash.com/photo-1615108395437-df128ad79e80?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-family="Fresh" style="--delay:0.00s">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=700&q=75" srcset="https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 370px" alt="Ocean Essence perfume bottle" width="700" height="875" loading="lazy" decoding="async">
+            <span class="card__tag">Fresh</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Ocean Essence</h3>
+            <p class="card__desc">Sea salt, bergamot and driftwood. Crisp, airy and refreshing.</p>
+            <div class="stars" role="img" aria-label="Rated 4 out of 5">★★★★<span>★</span></div>
+            <div class="card__foot">
+              <p class="price">Rp 980.000</p>
+              <button class="btn btn--dark add-to-cart" type="button" data-id="ocean-essence" data-name="Ocean Essence" data-price="980000" data-image="https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-family="Oriental" style="--delay:0.12s">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1593487568720-92097fb460fb?auto=format&fit=crop&w=700&q=75" srcset="https://images.unsplash.com/photo-1593487568720-92097fb460fb?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1593487568720-92097fb460fb?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1593487568720-92097fb460fb?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 370px" alt="Royal Amber perfume bottle" width="700" height="875" loading="lazy" decoding="async">
+            <span class="card__tag">Oriental</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Royal Amber</h3>
+            <p class="card__desc">Amber resin, vanilla bean and sandalwood. A warm, regal signature.</p>
+            <div class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★<span></span></div>
+            <div class="card__foot">
+              <p class="price">Rp 1.450.000</p>
+              <button class="btn btn--dark add-to-cart" type="button" data-id="royal-amber" data-name="Royal Amber" data-price="1450000" data-image="https://images.unsplash.com/photo-1593487568720-92097fb460fb?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-family="Fresh" style="--delay:0.24s">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=700&q=75" srcset="https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=450&q=75 450w, https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 370px" alt="Pure Elegance perfume bottle" width="700" height="875" loading="lazy" decoding="async">
+            <span class="card__tag">Fresh</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Pure Elegance</h3>
+            <p class="card__desc">White tea, iris and cashmere wood. Clean, refined and effortless.</p>
+            <div class="stars" role="img" aria-label="Rated 4 out of 5">★★★★<span>★</span></div>
+            <div class="card__foot">
+              <p class="price">Rp 1.100.000</p>
+              <button class="btn btn--dark add-to-cart" type="button" data-id="pure-elegance" data-name="Pure Elegance" data-price="1100000" data-image="https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bestseller" id="bestseller" aria-labelledby="bestTitle">
+      <div class="container editorial">
+        <figure class="editorial__media reveal">
+          <img class="parallax" src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1000&q=75" alt="Black and gold perfume bottle, editorial still life" width="1000" height="1250" loading="lazy" decoding="async">
+        </figure>
+        <div class="editorial__info reveal">
+          <p class="eyebrow">Best Seller · No. 01</p>
+          <h2 id="bestTitle">Golden Oud</h2>
+          <p class="lead">An evening in liquid gold. Precious oud wrapped in saffron and warm leather.</p>
+          <dl class="notes">
+            <div><dt>Top</dt><dd>Saffron, Pink Pepper</dd></div>
+            <div><dt>Heart</dt><dd>Turkish Rose, Leather</dd></div>
+            <div><dt>Base</dt><dd>Oud, Amber, Sandalwood</dd></div>
+          </dl>
+          <div class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</div>
+          <p class="price price--large">Rp 1.850.000 <small>/ 50 ml</small></p>
+          <button class="btn btn--gold add-to-cart" type="button" data-id="golden-oud" data-name="Golden Oud" data-price="1850000" data-image="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=200&q=75">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2 id="aboutTitle">The Art of Presence</h2>
+          <blockquote>“Every fragrance carries a story. We create timeless scents that express personality, confidence, and elegance.”</blockquote>
+          <p>We compose with patience: a few noble ingredients, balanced until they feel effortless on the skin.</p>
+          <a href="#collection" class="btn btn--outline">Discover the Scents</a>
+        </div>
+        <figure class="about__media reveal">
+          <img class="parallax" src="https://images.unsplash.com/photo-1718466044521-d38654f3ba0a?auto=format&fit=crop&w=900&q=75" alt="A group of perfume bottles on a table" width="900" height="1100" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section testimonials" aria-labelledby="testiTitle" aria-roledescription="carousel">
+      <div class="container narrow reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2 id="testiTitle">Client Impressions</h2>
+        <p class="sample-note">Sample content. Replace with real customer reviews before launch.</p>
+        <div class="slider" id="slider" tabindex="0">
+          <div class="slider__track" id="track">
+            <figure class="slide"><blockquote>Sample review: describe how the scent develops from the first spray to the evening.</blockquote><figcaption>Customer Name <span>City · Midnight Rose</span></figcaption></figure>
+            <figure class="slide"><blockquote>Sample review: share how long the fragrance lasts and when it is worn most.</blockquote><figcaption>Customer Name <span>City · Golden Oud</span></figcaption></figure>
+            <figure class="slide"><blockquote>Sample review: tell readers about the packaging, delivery and gifting experience.</blockquote><figcaption>Customer Name <span>City · Royal Amber</span></figcaption></figure>
+          </div>
+        </div>
+        <div class="slider__nav">
+          <button type="button" class="arrow" id="prev" aria-label="Previous testimonial">←</button>
+          <div class="dots" id="dots"></div>
+          <button type="button" class="arrow" id="next" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter" aria-labelledby="newsTitle">
+      <div class="container">
+        <div class="glass newsletter__box reveal">
+          <p class="eyebrow">The Inner Circle</p>
+          <h2 id="newsTitle">Receive Our Private Notes</h2>
+          <p>New releases and stories from the atelier, delivered quietly to your inbox.</p>
+          <form id="newsletterForm" novalidate>
+            <label class="sr-only" for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button type="submit" class="btn btn--gold">Subscribe</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div>
+        <a href="#home" class="logo">ÉLÉGANCE</a>
+        <p>Scent that defines your elegance.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <a href="#home">Home</a><a href="#collection">Collection</a><a href="#bestseller">Best Seller</a><a href="#about">About</a>
+      </nav>
+      <div>
+        <h3>Follow</h3>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <address>
+        <h3>Contact</h3>
+        <a href="mailto:hello@elegance.example">hello@elegance.example</a>
+        <p>Jakarta, Indonesia</p>
+        <p>Mon – Sat, 10.00 – 18.00 WIB</p>
+      </address>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> ÉLÉGANCE PARFUM. All rights reserved.</p>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" inert>
+    <div class="cart__head">
+      <h2 id="cartTitle">Your Cart</h2>
+      <button type="button" class="cart__close" id="cartClose" aria-label="Close cart">×</button>
+    </div>
+    <ul class="cart__items" id="cartItems"></ul>
+    <div class="cart__foot">
+      <p class="cart__total"><span>Subtotal</span><strong id="cartTotal">Rp 0</strong></p>
+      <button type="button" class="btn btn--gold btn--block" id="checkout">Checkout</button>
+      <p class="cart__note" id="cartNote" role="status"></p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
